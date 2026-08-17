@@ -277,7 +277,7 @@ if not vim.uv.fs_stat(fff_dl.get_binary_path()) then
 end
 require('fff').setup()
 vim.keymap.set('n', '<C-p>', function() require('fff').find_files() end)
-vim.keymap.set('n', '<leader>gs', function() require('fff').live_grep() end)
+vim.keymap.set('n', '<leader>gs', function() require('fff').live_grep({ grep = { modes = {'fuzzy', 'plain' }}}) end)
 vim.keymap.set('n', '<leader>ws', function() require('fff').live_grep({ query = vim.fn.expand('<cword>') }) end)
 vim.keymap.set('v', '<leader>ws', function()
   vim.cmd('noau normal! "zy')
