@@ -63,4 +63,4 @@ ln -s ~/dotfiles/.config/ghostty ~/.config/ghostty
 
 - **`.gitconfig`** includes `~/.gitconfig-local` for machine-specific overrides (missing file is silently ignored by git)
 - **`.zshrc`** resolves its own symlink to find the repo and sets `ZSH_CUSTOM` to `<repo>/.oh-my-zsh/custom`, so custom plugins and themes are loaded from the repo rather than from Oh My Zsh's own custom directory. The repo can live anywhere
-- **macOS-specific configs** (Karabiner, Ghostty, Homebrew) are harmlessly symlinked on Linux — they just won't be used
+- **macOS-specific configs** (Karabiner, Ghostty, Rex, Homebrew) are harmlessly symlinked on Linux — they just won't be used
